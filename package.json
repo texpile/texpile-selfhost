@@ -1,0 +1,24 @@
+{
+	"name": "texpile-selfhost",
+	"private": true,
+	"type": "module",
+	"license": "AGPL-3.0-only",
+	"packageManager": "pnpm@10.14.0",
+	"scripts": {
+		"setup": "git submodule update --init && pnpm --dir texpile install --frozen-lockfile && pnpm install --frozen-lockfile",
+		"check": "tsc --noEmit -p .",
+		"build": "node scripts/pack.mjs"
+	},
+	"dependencies": {
+		"lib0": "link:texpile/apps/texpile-editor/node_modules/lib0",
+		"ws": "^8.23.1",
+		"y-protocols": "link:texpile/apps/texpile-editor/node_modules/y-protocols",
+		"yjs": "link:texpile/apps/texpile-editor/node_modules/yjs"
+	},
+	"devDependencies": {
+		"@types/node": "^24.0.0",
+		"@types/ws": "^8.18.1",
+		"esbuild": "^0.28.2",
+		"typescript": "^6.0.3"
+	}
+}

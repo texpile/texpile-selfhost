@@ -1,0 +1,4 @@
+[submodule "texpile"]
+	path = texpile
+	url = https://github.com/texpile/texpile
+	shallow = true

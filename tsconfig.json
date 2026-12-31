@@ -1,0 +1,22 @@
+{
+	"compilerOptions": {
+		"target": "es2023",
+		"module": "es2022",
+		"moduleResolution": "bundler",
+		"lib": ["es2023", "dom", "dom.iterable"],
+		"types": ["node"],
+		"strict": true,
+		"noEmit": true,
+		"skipLibCheck": true,
+		"verbatimModuleSyntax": true,
+		"allowImportingTsExtensions": true,
+		"paths": { "$lib/*": ["./texpile/apps/texpile-editor/src/lib/*"], "$shared/*": ["./shared/*"] }
+	},
+	"include": [
+		"src",
+		"shared",
+		"template",
+		"./texpile/apps/texpile-editor/src/app.d.ts",
+		"./texpile/apps/texpile-editor/src/lib/languages/latex/knowledge/bundledPackageIds.d.ts"
+	]
+}
