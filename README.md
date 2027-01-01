@@ -2,9 +2,7 @@
 
 Host [Texpile](https://github.com/texpile/texpile)'s shared projects on your own computer or server. A Texpile shared project, not to be confused with a shared session, is a way for people to collaborate permanently with a given link, like Overleaf, Google Docs, and other real-time online editors. [See more](https://texpile.com/docs/collaboration/shared-projects).
 
-Texpile maintains a private, official implementation of shared projects. We recommend you consider using it first before trying to self-host.
-
-This repository is not a complete product. Instead, it should be a very far along starting point for you to implement the self-hosting you wish to see.
+Texpile maintains a private, official implementation of shared projects, which uses the vast majority of the code in this repository, along with an adapter for our hosting provider. We recommend that you consider using it before trying to self-host.
 
 Whoever runs the server can read every project on it.
 
